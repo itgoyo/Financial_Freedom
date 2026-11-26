@@ -323,34 +323,34 @@
 
 | 频道 | 博主 | 内容方向 |
 |------|------|---------|
-| Graham Stephan | Graham Stephan | 激进储蓄、房地产投资、财务独立（FIRE），以「支出审查」闻名 |
-| Andrei Jikh | Andrei Jikh | 股息投资、信用卡策略、被动收入，可视化讲解 |
-| The Plain Bagel | Cory Roper | CFA 背景，客观拆解金融概念与投资误区 |
-| Minority Mindset | Jaspreet Singh | 债务、税务、投资体系，面向年轻人 |
-| Financial Education | Jeremy Lefebvre | 基本面分析、美股 ETF、房地产 |
-| The Swedish Investor | Erik | 解读格雷厄姆、巴菲特、芒格等投资大师思想 |
-| WhiteBoard Finance | Marko Zlatic | 白板讲解指数基金、资产配置、宏观逻辑 |
-| Ben Felix – Common Sense Investing | Ben Felix（CFA） | 基于学术研究的理性投资、指数基金、行为金融 |
-| Ali Abdaal | Ali Abdaal | 生产力与个人成长，可比作时间投资 |
-| Dave Ramsey | Dave Ramsey | 债务清偿、预算管理，「财务和平」理念 |
-| Ramit Sethi | Ramit Sethi | 有意识的消费与自动化理财体系 |
-| The Money Guy Show | Brian Preston / Bo Hanson | 财务规划与「财富阶梯」框架 |
-| Mark Tilbury | Mark Tilbury | 理财入门与经济常识 |
-| Humphrey Yang | Humphrey Yang | 复利、指数基金等概念可视化 |
-| Meet Kevin | Kevin Paffrath | 房地产与美股，观点鲜明需批判性看待 |
-| Two Cents | PBS | 公共电视台的理财科普 |
-| CNBC / Bloomberg | 机构频道 | 全球市场新闻与深度访谈 |
-| Warren Buffett（伯克希尔股东大会） | 官方频道 | 每年股东大会，最珍贵的投资公开课 |
+| [Graham Stephan](https://www.youtube.com/results?search_query=Graham+Stephan) | Graham Stephan | 激进储蓄、房地产投资、财务独立（FIRE），以「支出审查」闻名 |
+| [Andrei Jikh](https://www.youtube.com/results?search_query=Andrei+Jikh) | Andrei Jikh | 股息投资、信用卡策略、被动收入，可视化讲解 |
+| [The Plain Bagel](https://www.youtube.com/results?search_query=The+Plain+Bagel) | Cory Roper | CFA 背景，客观拆解金融概念与投资误区 |
+| [Minority Mindset](https://www.youtube.com/results?search_query=Minority+Mindset) | Jaspreet Singh | 债务、税务、投资体系，面向年轻人 |
+| [Financial Education](https://www.youtube.com/results?search_query=Financial+Education+Jeremy+Lefebvre) | Jeremy Lefebvre | 基本面分析、美股 ETF、房地产 |
+| [The Swedish Investor](https://www.youtube.com/results?search_query=The+Swedish+Investor) | Erik | 解读格雷厄姆、巴菲特、芒格等投资大师思想 |
+| [WhiteBoard Finance](https://www.youtube.com/results?search_query=WhiteBoard+Finance) | Marko Zlatic | 白板讲解指数基金、资产配置、宏观逻辑 |
+| [Ben Felix – Common Sense Investing](https://www.youtube.com/results?search_query=Ben+Felix+Common+Sense+Investing) | Ben Felix（CFA） | 基于学术研究的理性投资、指数基金、行为金融 |
+| [Ali Abdaal](https://www.youtube.com/results?search_query=Ali+Abdaal) | Ali Abdaal | 生产力与个人成长，可比作时间投资 |
+| [Dave Ramsey](https://www.youtube.com/results?search_query=Dave+Ramsey) | Dave Ramsey | 债务清偿、预算管理，「财务和平」理念 |
+| [Ramit Sethi](https://www.youtube.com/results?search_query=Ramit+Sethi) | Ramit Sethi | 有意识的消费与自动化理财体系 |
+| [The Money Guy Show](https://www.youtube.com/results?search_query=The+Money+Guy+Show) | Brian Preston / Bo Hanson | 财务规划与「财富阶梯」框架 |
+| [Mark Tilbury](https://www.youtube.com/results?search_query=Mark+Tilbury) | Mark Tilbury | 理财入门与经济常识 |
+| [Humphrey Yang](https://www.youtube.com/results?search_query=Humphrey+Yang) | Humphrey Yang | 复利、指数基金等概念可视化 |
+| [Meet Kevin](https://www.youtube.com/results?search_query=Meet+Kevin) | Kevin Paffrath | 房地产与美股，观点鲜明需批判性看待 |
+| [Two Cents](https://www.youtube.com/results?search_query=Two+Cents+PBS) | PBS | 公共电视台的理财科普 |
+| [CNBC](https://www.youtube.com/results?search_query=CNBC) / [Bloomberg](https://www.youtube.com/results?search_query=Bloomberg) | 机构频道 | 全球市场新闻与深度访谈 |
+| [Warren Buffett（伯克希尔股东大会）](https://www.youtube.com/results?search_query=Berkshire+Hathaway+Annual+Meeting) | 官方频道 | 每年股东大会，最珍贵的投资公开课 |
 
 中文财经频道：
 
 | 频道 | 内容方向 |
 |------|---------|
-| 小 Lin 说 | 商业、宏观经济、金融事件的深度解读 |
-| 美投讲美股 / 美投 Investing | 美股市场与公司分析 |
-| 游庭皓的财经皓角 | 总体经济、景气循环、盘中解读 |
-| 财经 M 平方（MacroMicro） | 全球经济数据图表与分析 |
-| 慢活夫妻 | 美股价值投资与理财心态 |
+| [小 Lin 说](https://www.youtube.com/results?search_query=小+Lin+说) | 商业、宏观经济、金融事件的深度解读 |
+| [美投讲美股](https://www.youtube.com/results?search_query=美投讲美股) / [美投 Investing](https://www.youtube.com/results?search_query=美投investing) | 美股市场与公司分析 |
+| [游庭皓的财经皓角](https://www.youtube.com/results?search_query=游庭皓的财经皓角) | 总体经济、景气循环、盘中解读 |
+| [财经 M 平方（MacroMicro）](https://www.youtube.com/results?search_query=财经M平方+MacroMicro) | 全球经济数据图表与分析 |
+| [慢活夫妻](https://www.youtube.com/results?search_query=慢活夫妻+投资) | 美股价值投资与理财心态 |
 | 财报解读类频道 | 财报分析与公司研究 |
 
 ### 2.3 哔哩哔哩（B站）
@@ -359,34 +359,34 @@
 
 | UP 主 | 内容方向 |
 |------|---------|
-| 小 Lin 说 | 商业与宏观经济深度解读，叙事清晰 |
-| 巫师财经 | 资本与商业故事，案例化讲解 |
-| 半佛仙人 | 商业与消费现象的解构，风格鲜明 |
-| 温义飞的经济小课堂 | 宏观与国际经济 |
-| 王骁 Albert | 宏观经济与政策解读 |
-| 星话大白 | 宏观与金融的深度分析 |
-| 所长林超 | 跨学科的通识型经济科普 |
-| 珍大户 | 财经科普，著有《认知世界的经济学》 |
-| 鹤老师说经济 | 经济史与理财常识，板书风格 |
-| 财经不眠姐 | 从宏观数据、行业风口与品牌兴衰切入 |
-| 韩秀云讲经济 | 清华大学副教授，宏观政策通俗解读 |
-| 宋鸿兵观天下 | 货币史、国际金融格局 |
-| 付鹏的财经世界 | 前中金首席策略师，全球宏观与大宗商品 |
-| 汤山老王 | 宏观经济与理财经济学 |
-| 芝士财富 | 轻量化财经科普 |
+| [小 Lin 说](https://search.bilibili.com/all?keyword=小Lin说) | 商业与宏观经济深度解读，叙事清晰 |
+| [巫师财经](https://search.bilibili.com/all?keyword=巫师财经) | 资本与商业故事，案例化讲解 |
+| [半佛仙人](https://search.bilibili.com/all?keyword=半佛仙人) | 商业与消费现象的解构，风格鲜明 |
+| [温义飞的经济小课堂](https://search.bilibili.com/all?keyword=温义飞) | 宏观与国际经济 |
+| [王骁 Albert](https://search.bilibili.com/all?keyword=王骁Albert) | 宏观经济与政策解读 |
+| [星话大白](https://search.bilibili.com/all?keyword=星话大白) | 宏观与金融的深度分析 |
+| [所长林超](https://search.bilibili.com/all?keyword=所长林超) | 跨学科的通识型经济科普 |
+| [珍大户](https://search.bilibili.com/all?keyword=珍大户) | 财经科普，著有《认知世界的经济学》 |
+| [鹤老师说经济](https://search.bilibili.com/all?keyword=鹤老师说经济) | 经济史与理财常识，板书风格 |
+| [财经不眠姐](https://search.bilibili.com/all?keyword=财经不眠姐) | 从宏观数据、行业风口与品牌兴衰切入 |
+| [韩秀云讲经济](https://search.bilibili.com/all?keyword=韩秀云讲经济) | 清华大学副教授，宏观政策通俗解读 |
+| [宋鸿兵观天下](https://search.bilibili.com/all?keyword=宋鸿兵观天下) | 货币史、国际金融格局 |
+| [付鹏的财经世界](https://search.bilibili.com/all?keyword=付鹏的财经世界) | 前中金首席策略师，全球宏观与大宗商品 |
+| [汤山老王](https://search.bilibili.com/all?keyword=汤山老王) | 宏观经济与理财经济学 |
+| [芝士财富](https://search.bilibili.com/all?keyword=芝士财富) | 轻量化财经科普 |
 
 投资 / 基金 / 财报垂直方向：
 
 | UP 主 | 内容方向 |
 |------|---------|
-| 银行螺丝钉 | 指数基金与定投理念 |
-| 认真的天马 | 基金与资产配置 |
-| 木鱼 ETF | ETF 相关分析 |
-| 老男孩投资家 | 零基础基本面教学与财报解读 |
-| 金融学长 | 投行学与系统化金融知识 |
-| 小牛财情 | 基本面 + 技术面结合 |
-| 小草论市 | 板块把握 |
-| 复利的奇迹 / fire 定投 / 基金定投钉子户 | 定投与长期投资实践者 |
+| [银行螺丝钉](https://search.bilibili.com/all?keyword=银行螺丝钉) | 指数基金与定投理念 |
+| [认真的天马](https://search.bilibili.com/all?keyword=认真的天马) | 基金与资产配置 |
+| [木鱼 ETF](https://search.bilibili.com/all?keyword=木鱼ETF) | ETF 相关分析 |
+| [老男孩投资家](https://search.bilibili.com/all?keyword=老男孩投资家) | 零基础基本面教学与财报解读 |
+| [金融学长](https://search.bilibili.com/all?keyword=金融学长) | 投行学与系统化金融知识 |
+| [小牛财情](https://search.bilibili.com/all?keyword=小牛财情) | 基本面 + 技术面结合 |
+| [小草论市](https://search.bilibili.com/all?keyword=小草论市) | 板块把握 |
+| [复利的奇迹](https://search.bilibili.com/all?keyword=复利的奇迹) / [fire 定投](https://search.bilibili.com/all?keyword=fire定投) / [基金定投钉子户](https://search.bilibili.com/all?keyword=基金定投钉子户) | 定投与长期投资实践者 |
 
 > 说明：B 站财经 UP 主数量众多、活跃度变化快，以上为公开资料中反复出现的代表名单。社区还流传一些民间「财经 UP 主分级」帖子，仅可作参考，不应视为评价结论。
 
@@ -396,50 +396,52 @@
 
 | 博主 | 内容方向 |
 |------|---------|
-| 直男财经 | 财经热点通俗解读 |
-| 小 A 学财经 | 财经知识科普 |
-| 爱理财的小羊 | 理财入门与基金 |
-| 唐子棋 | 财经解读 |
-| N 小黑财经 | 财经热点 |
-| 韩秀云讲经济 | 宏观政策解读（同 B 站） |
-| 巫师财经 | 商业与资本故事（同 B 站） |
-| 全说商业 | 商业案例 |
-| 资本论 | 财经解读 |
-| 公信财经 | 财经资讯 |
-| 狗总 | 黄金与宏观行情，主打「实盘透明 + 大白话」 |
-| 但斌 | 价值投资观点，知名私募人士 |
-| 赚总 / 老雷财经 / 美刀哥 / 美投君 / Richard 在加州 | 海外市场与投资实战分享 |
-| 周文强老师工作室 | 财商教育类内容 |
+| [直男财经](https://www.douyin.com/search/直男财经) | 财经热点通俗解读 |
+| [小 A 学财经](https://www.douyin.com/search/小A学财经) | 财经知识科普 |
+| [爱理财的小羊](https://www.douyin.com/search/爱理财的小羊) | 理财入门与基金 |
+| [唐子棋](https://www.douyin.com/search/唐子棋) | 财经解读 |
+| [N 小黑财经](https://www.douyin.com/search/N小黑财经) | 财经热点 |
+| [韩秀云讲经济](https://www.douyin.com/search/韩秀云讲经济) | 宏观政策解读（同 B 站） |
+| [巫师财经](https://www.douyin.com/search/巫师财经) | 商业与资本故事（同 B 站） |
+| [全说商业](https://www.douyin.com/search/全说商业) | 商业案例 |
+| [资本论](https://www.douyin.com/search/资本论) | 财经解读 |
+| [公信财经](https://www.douyin.com/search/公信财经) | 财经资讯 |
+| [狗总](https://www.douyin.com/search/狗总) | 黄金与宏观行情，主打「实盘透明 + 大白话」 |
+| [但斌](https://www.douyin.com/search/但斌) | 价值投资观点，知名私募人士 |
+| [赚总](https://www.douyin.com/search/赚总) / [老雷财经](https://www.douyin.com/search/老雷财经) / [美刀哥](https://www.douyin.com/search/美刀哥) / [美投君](https://www.douyin.com/search/美投君) / [Richard 在加州](https://www.douyin.com/search/Richard在加州) | 海外市场与投资实战分享 |
+| [周文强老师工作室](https://www.douyin.com/search/周文强) | 财商教育类内容 |
 
 > 注意：抖音内容碎片化、娱乐性强，很多账号以「情绪价值」为主。请将短视频作为兴趣入口，系统学习仍应回到书籍与权威渠道。
 
 ### 2.5 微信公众号 / 今日头条
 
+> 说明：微信公众号无公开网页主页，以下链接跳转到搜狗微信搜索对应公众号，点击后认准认证账号关注。
+
 | 公众号 / 账号 | 内容方向 |
 |------|---------|
-| 李笑来相关 | 李笑来公众号（认知与投资） |
-| 卫斯理的投研笔记 | 投研笔记 |
-| 美股研究社 / 美股投资网 / 美投 investing | 美股研究 |
-| Barrons 巴伦 | 《巴伦周刊》中文内容 |
-| 日经中文网 | 日本经济与全球产业 |
-| 价投谷子地 | 国内银行股研究 |
-| 齐俊杰看财经 | 财经解读 |
-| 香帅的北大金融学课 / 香帅的金融江湖 | 本土金融观察 |
-| 刘润 | 商业与职场 |
-| 吴晓波频道 | 财经与商业观察 |
-| 叶檀财经 | 财经评论 |
-| 华尔街见闻 | 全球宏观与海外市场 |
-| 但斌 | 价值投资观点 |
-| Coreen 士仪 / Mr 孙宁 | 宏观经济与市场分析 |
+| 李笑来相关 | [李笑来公众号](https://weixin.sogou.com/weixin?type=1&query=李笑来)（认知与投资） |
+| [卫斯理的投研笔记](https://weixin.sogou.com/weixin?type=1&query=卫斯理的投研笔记) | 投研笔记 |
+| [美股研究社](https://weixin.sogou.com/weixin?type=1&query=美股研究社) / [美股投资网](https://weixin.sogou.com/weixin?type=1&query=美股投资网) / [美投 investing](https://weixin.sogou.com/weixin?type=1&query=美投investing) | 美股研究 |
+| [Barrons 巴伦](https://weixin.sogou.com/weixin?type=1&query=巴伦) | 《巴伦周刊》中文内容 |
+| [日经中文网](https://weixin.sogou.com/weixin?type=1&query=日经中文网) | 日本经济与全球产业 |
+| [价投谷子地](https://weixin.sogou.com/weixin?type=1&query=价投谷子地) | 国内银行股研究 |
+| [齐俊杰看财经](https://weixin.sogou.com/weixin?type=1&query=齐俊杰看财经) | 财经解读 |
+| [香帅的北大金融学课](https://weixin.sogou.com/weixin?type=1&query=香帅) / [香帅的金融江湖](https://weixin.sogou.com/weixin?type=1&query=香帅的金融江湖) | 本土金融观察 |
+| [刘润](https://weixin.sogou.com/weixin?type=1&query=刘润) | 商业与职场 |
+| [吴晓波频道](https://weixin.sogou.com/weixin?type=1&query=吴晓波频道) | 财经与商业观察 |
+| [叶檀财经](https://weixin.sogou.com/weixin?type=1&query=叶檀财经) | 财经评论 |
+| [华尔街见闻](https://weixin.sogou.com/weixin?type=1&query=华尔街见闻) | 全球宏观与海外市场 |
+| [但斌](https://weixin.sogou.com/weixin?type=1&query=但斌) | 价值投资观点 |
+| [Coreen 士仪](https://weixin.sogou.com/weixin?type=1&query=Coreen士仪) / [Mr 孙宁](https://weixin.sogou.com/weixin?type=1&query=孙宁) | 宏观经济与市场分析 |
 
 ### 2.6 雪球 / 知乎 / 其他
 
 | 平台 / 账号 | 内容方向 |
 |------|---------|
-| 大道无形我有型（段永平） | 雪球知名的价值投资者，段永平的投资问答广受欢迎 |
-| 雪球 | 价值投资氛围浓，聚集大量公司深度拆解与行业分析（详见 [3.3 投资社区](#33-投资社区)） |
-| 知乎 | 财经话题下的观点与经验分享，适合问题式学习 |
-| 小红书 | 近年理财内容快速增长，适合入门者，但需注意内容质量参差 |
+| [大道无形我有型（段永平）](https://xueqiu.com/u/1247347556) | 雪球知名的价值投资者，段永平的投资问答广受欢迎 |
+| [雪球](https://xueqiu.com) | 价值投资氛围浓，聚集大量公司深度拆解与行业分析（详见 [3.3 投资社区](#33-投资社区)） |
+| [知乎](https://www.zhihu.com) | 财经话题下的观点与经验分享，适合问题式学习 |
+| [小红书](https://www.xiaohongshu.com) | 近年理财内容快速增长，适合入门者，但需注意内容质量参差 |
 | 播客 | 中文财经播客（如「知行小酒馆」「不合时宜」「商业就是这样」等）适合通勤学习 |
 
 ---
