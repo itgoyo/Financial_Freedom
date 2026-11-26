@@ -104,110 +104,110 @@
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《富爸爸，穷爸爸》 | 罗伯特·清崎 | 资产与负债的经典定义 |
-| 《富爸爸财务自由之路》 | 罗伯特·清崎 | ESBI 四种象限与现金流象限 |
-| 《小狗钱钱》 | 博多·舍费尔 | 童话体理财启蒙，附「成功日记」方法 |
-| 《小狗钱钱 2》 | 博多·舍费尔 | 从储蓄到投资，建立基金与股票认知 |
-| 《财务自由之路》 | 博多·舍费尔 | 债务清偿、储蓄、投资三阶段 |
-| 《有钱人和你想的不一样》 | 哈维·艾克 | 拆解贫富思维方式差异 |
-| 《百万富翁快车道》 | MJ·德马科 | 跳出「死工资」慢车道，建立商业快车道 |
-| 《慢慢变富》 | 松浦弥太郎 | 长期主义与「不被金钱支配」的生活态度 |
-| 《财富的秘密》 | 华莱士·沃特尔斯 | 早期成功学财富经典 |
-| 《第一本经济学书》/《经济学常识》类 | — | 补 basics，理解价格与供需 |
+| [《富爸爸，穷爸爸》](https://search.douban.com/book/subject_search?search_text=富爸爸穷爸爸) | 罗伯特·清崎 | 资产与负债的经典定义 |
+| [《富爸爸财务自由之路》](https://search.douban.com/book/subject_search?search_text=富爸爸财务自由之路) | 罗伯特·清崎 | ESBI 四种象限与现金流象限 |
+| [《小狗钱钱》](https://search.douban.com/book/subject_search?search_text=小狗钱钱) | 博多·舍费尔 | 童话体理财启蒙，附「成功日记」方法 |
+| [《小狗钱钱2》](https://search.douban.com/book/subject_search?search_text=小狗钱钱2) | 博多·舍费尔 | 从储蓄到投资，建立基金与股票认知 |
+| [《财务自由之路》](https://search.douban.com/book/subject_search?search_text=财务自由之路) | 博多·舍费尔 | 债务清偿、储蓄、投资三阶段 |
+| [《有钱人和你想的不一样》](https://search.douban.com/book/subject_search?search_text=有钱人和你想的不一样) | 哈维·艾克 | 拆解贫富思维方式差异 |
+| [《百万富翁快车道》](https://search.douban.com/book/subject_search?search_text=百万富翁快车道) | MJ·德马科 | 跳出「死工资」慢车道，建立商业快车道 |
+| [《慢慢变富》](https://search.douban.com/book/subject_search?search_text=慢慢变富) | 松浦弥太郎 | 长期主义与「不被金钱支配」的生活态度 |
+| [《财富的秘密》](https://search.douban.com/book/subject_search?search_text=财富的秘密) | 华莱士·沃特尔斯 | 早期成功学财富经典 |
+| [《第一本经济学书》](https://search.douban.com/book/subject_search?search_text=第一本经济学书)/[《经济学常识》](https://search.douban.com/book/subject_search?search_text=经济学常识)类 | — | 补 basics，理解价格与供需 |
 
 ### 1.3 价值投资与投资经典
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《证券分析》 | 本杰明·格雷厄姆 | 价值投资理论奠基之作 |
-| 《聪明的投资者》 | 本杰明·格雷厄姆 | 面向个人投资者的策略指南 |
-| 《巴菲特致股东的信》 | 沃伦·巴菲特 | 历年股东信精选 |
-| 《穷查理宝典》 | 查理·芒格 | 多元思维模型与逆向思维 |
-| 《怎样选择成长股》 | 菲利普·费雪 | 成长股研究的 15 个要点 |
-| 《投资中最简单的事》 | 邱国鹭 | 价值投资本土化实践 |
-| 《投资中不简单的事》 | 邱国鹭 等 | 从理念到方法的延伸 |
-| 《文明、现代化、价值投资与中国》 | 李录 | 价值投资的文明视角 |
-| 《价值》 | 张磊 | 高瓴创始人的长期价值投资实践 |
-| 《手把手教你读财报》 | 唐朝 | 财报入门与排雷 |
-| 《巴菲特的投资组合》 | 哈里·马克威茨 等 | 集中投资与概率思维 |
-| 《查理·芒格的投资思想》 | 戴维·克拉克 | 芒格思想体系化整理 |
-| 《彼得·林奇的成功投资》 | 彼得·林奇 | 普通人也能读懂的选股方法 |
-| 《彼得·林奇教你理财》 | 彼得·林奇 | 从零开始的理财启蒙 |
-| 《One Up on Wall Street》 | 彼得·林奇 | 《彼得·林奇的成功投资》英文原名 |
-| 《安全边际》 | 塞思·卡拉曼 | 价值投资的风险控制经典 |
-| 《资本回报》 | 马拉松资本 | 资本周期理论 |
+| [《证券分析》](https://search.douban.com/book/subject_search?search_text=证券分析) | 本杰明·格雷厄姆 | 价值投资理论奠基之作 |
+| [《聪明的投资者》](https://search.douban.com/book/subject_search?search_text=聪明的投资者) | 本杰明·格雷厄姆 | 面向个人投资者的策略指南 |
+| [《巴菲特致股东的信》](https://search.douban.com/book/subject_search?search_text=巴菲特致股东的信) | 沃伦·巴菲特 | 历年股东信精选 |
+| [《穷查理宝典》](https://search.douban.com/book/subject_search?search_text=穷查理宝典) | 查理·芒格 | 多元思维模型与逆向思维 |
+| [《怎样选择成长股》](https://search.douban.com/book/subject_search?search_text=怎样选择成长股) | 菲利普·费雪 | 成长股研究的 15 个要点 |
+| [《投资中最简单的事》](https://search.douban.com/book/subject_search?search_text=投资中最简单的事) | 邱国鹭 | 价值投资本土化实践 |
+| [《投资中不简单的事》](https://search.douban.com/book/subject_search?search_text=投资中不简单的事) | 邱国鹭 等 | 从理念到方法的延伸 |
+| [《文明、现代化、价值投资与中国》](https://search.douban.com/book/subject_search?search_text=文明现代化价值投资与中国) | 李录 | 价值投资的文明视角 |
+| [《价值》](https://search.douban.com/book/subject_search?search_text=价值) | 张磊 | 高瓴创始人的长期价值投资实践 |
+| [《手把手教你读财报》](https://search.douban.com/book/subject_search?search_text=手把手教你读财报) | 唐朝 | 财报入门与排雷 |
+| [《巴菲特的投资组合》](https://search.douban.com/book/subject_search?search_text=巴菲特的投资组合) | 哈里·马克威茨 等 | 集中投资与概率思维 |
+| [《查理·芒格的投资思想》](https://search.douban.com/book/subject_search?search_text=查理·芒格的投资思想) | 戴维·克拉克 | 芒格思想体系化整理 |
+| [《彼得·林奇的成功投资》](https://search.douban.com/book/subject_search?search_text=彼得·林奇的成功投资) | 彼得·林奇 | 普通人也能读懂的选股方法 |
+| [《彼得·林奇教你理财》](https://search.douban.com/book/subject_search?search_text=彼得·林奇教你理财) | 彼得·林奇 | 从零开始的理财启蒙 |
+| [《One Up on Wall Street》](https://search.douban.com/book/subject_search?search_text=One Up on Wall Street) | 彼得·林奇 | 《彼得·林奇的成功投资》英文原名 |
+| [《安全边际》](https://search.douban.com/book/subject_search?search_text=安全边际) | 塞思·卡拉曼 | 价值投资的风险控制经典 |
+| [《资本回报》](https://search.douban.com/book/subject_search?search_text=资本回报) | 马拉松资本 | 资本周期理论 |
 
 ### 1.4 投资心理与行为金融
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《思考，快与慢》 | 丹尼尔·卡尼曼 | 系统 1 与系统 2，认知偏差大全 |
-| 《金钱心理学》 | 摩根·豪塞尔 | 财富行为背后的心理机制 |
-| 《非理性繁荣》 | 罗伯特·希勒 | 泡沫背后的人类心理 |
-| 《投资心理学》 | 约翰·诺夫辛格 | 过度自信、损失厌恶等心理陷阱 |
-| 《投资的怪圈》 | 贾森·茨威格 | 投资者行为误区 |
-| 《怪诞行为学》系列 | 丹·艾瑞里 | 非理性行为的实验研究 |
-| 《影响力》 | 罗伯特·西奥迪尼 | 说服与操控的心理学 |
-| 《黑天鹅》 | 纳西姆·塔勒布 | 极端事件与认知盲区 |
-| 《反脆弱》 | 纳西姆·塔勒布 | 从不确定性中获益 |
-| 《随机漫步的傻瓜》 | 纳西姆·塔勒布 | 运气与技能的混淆 |
-| 《认知盈余》 | 克莱·舍基 | — |
-| 《清醒思考的艺术》 | 罗尔夫·多贝里 | 52 种思维错误 |
-| 《象与骑象人》 | 乔纳森·海特 | 理性与感性的隐喻 |
+| [《思考，快与慢》](https://search.douban.com/book/subject_search?search_text=思考快与慢) | 丹尼尔·卡尼曼 | 系统 1 与系统 2，认知偏差大全 |
+| [《金钱心理学》](https://search.douban.com/book/subject_search?search_text=金钱心理学) | 摩根·豪塞尔 | 财富行为背后的心理机制 |
+| [《非理性繁荣》](https://search.douban.com/book/subject_search?search_text=非理性繁荣) | 罗伯特·希勒 | 泡沫背后的人类心理 |
+| [《投资心理学》](https://search.douban.com/book/subject_search?search_text=投资心理学) | 约翰·诺夫辛格 | 过度自信、损失厌恶等心理陷阱 |
+| [《投资的怪圈》](https://search.douban.com/book/subject_search?search_text=投资的怪圈) | 贾森·茨威格 | 投资者行为误区 |
+| [《怪诞行为学》](https://search.douban.com/book/subject_search?search_text=怪诞行为学)系列 | 丹·艾瑞里 | 非理性行为的实验研究 |
+| [《影响力》](https://search.douban.com/book/subject_search?search_text=影响力) | 罗伯特·西奥迪尼 | 说服与操控的心理学 |
+| [《黑天鹅》](https://search.douban.com/book/subject_search?search_text=黑天鹅) | 纳西姆·塔勒布 | 极端事件与认知盲区 |
+| [《反脆弱》](https://search.douban.com/book/subject_search?search_text=反脆弱) | 纳西姆·塔勒布 | 从不确定性中获益 |
+| [《随机漫步的傻瓜》](https://search.douban.com/book/subject_search?search_text=随机漫步的傻瓜) | 纳西姆·塔勒布 | 运气与技能的混淆 |
+| [《认知盈余》](https://search.douban.com/book/subject_search?search_text=认知盈余) | 克莱·舍基 | — |
+| [《清醒思考的艺术》](https://search.douban.com/book/subject_search?search_text=清醒思考的艺术) | 罗尔夫·多贝里 | 52 种思维错误 |
+| [《象与骑象人》](https://search.douban.com/book/subject_search?search_text=象与骑象人) | 乔纳森·海特 | 理性与感性的隐喻 |
 
 ### 1.5 宏观经济与周期
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《国富论》 | 亚当·斯密 | 经济学奠基之作 |
-| 《道德情操论》 | 亚当·斯密 | 市场与道德的关系 |
-| 《就业、利息与货币通论》 | 凯恩斯 | 宏观经济学开山之作 |
-| 《经济学原理》 | 曼昆 | 最经典的经济学教材 |
-| 《涛动周期论》 | 周金涛 | 康德拉季耶夫周期理论的中国实践 |
-| 《周期》 | 霍华德·马克斯 | 识别周期位置，做出更好的决策 |
-| 《债务危机》 | 瑞·达利欧 | 大周期与去杠杆的经典案例 |
-| 《动物精神》 | 乔治·阿克洛夫 / 罗伯特·希勒 | 心理与经济波动 |
-| 《金融炼金术》 | 乔治·索罗斯 | 反身性理论与趋势博弈 |
-| 《逃不开的经济周期》 | 拉斯·特维德 | 穿越周期的历史梳理 |
-| 《当下的冲击》/《大衰退》等 | — | 宏观经济读物 |
-| 《国家竞争优势》 | 迈克尔·波特 | 国家层面的竞争力来源 |
+| [《国富论》](https://search.douban.com/book/subject_search?search_text=国富论) | 亚当·斯密 | 经济学奠基之作 |
+| [《道德情操论》](https://search.douban.com/book/subject_search?search_text=道德情操论) | 亚当·斯密 | 市场与道德的关系 |
+| [《就业、利息与货币通论》](https://search.douban.com/book/subject_search?search_text=就业利息与货币通论) | 凯恩斯 | 宏观经济学开山之作 |
+| [《经济学原理》](https://search.douban.com/book/subject_search?search_text=经济学原理) | 曼昆 | 最经典的经济学教材 |
+| [《涛动周期论》](https://search.douban.com/book/subject_search?search_text=涛动周期论) | 周金涛 | 康德拉季耶夫周期理论的中国实践 |
+| [《周期》](https://search.douban.com/book/subject_search?search_text=周期) | 霍华德·马克斯 | 识别周期位置，做出更好的决策 |
+| [《债务危机》](https://search.douban.com/book/subject_search?search_text=债务危机) | 瑞·达利欧 | 大周期与去杠杆的经典案例 |
+| [《动物精神》](https://search.douban.com/book/subject_search?search_text=动物精神) | 乔治·阿克洛夫 / 罗伯特·希勒 | 心理与经济波动 |
+| [《金融炼金术》](https://search.douban.com/book/subject_search?search_text=金融炼金术) | 乔治·索罗斯 | 反身性理论与趋势博弈 |
+| [《逃不开的经济周期》](https://search.douban.com/book/subject_search?search_text=逃不开的经济周期) | 拉斯·特维德 | 穿越周期的历史梳理 |
+| [《当下的冲击》](https://search.douban.com/book/subject_search?search_text=当下的冲击)/[《大衰退》](https://search.douban.com/book/subject_search?search_text=大衰退)等 | — | 宏观经济读物 |
+| [《国家竞争优势》](https://search.douban.com/book/subject_search?search_text=国家竞争优势) | 迈克尔·波特 | 国家层面的竞争力来源 |
 
 ### 1.6 财富思维与个人成长
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《纳瓦尔宝典》 | 埃里克·乔根森 | 财富与幸福的底层逻辑 |
-| 《原则》 | 瑞·达利欧 | 生活与工作的原则体系 |
-| 《5 分钟商学院》 | 刘润 | 像经营公司一样经营自己 |
-| 《穷查理宝典》 | 查理·芒格 | 同前，思维模型部分 |
-| 《把时间当作朋友》 | 李笑来 | 时间不可管理，只能管理自己 |
-| 《认知觉醒》 | 周岭 | 开启自我改变的原动力 |
-| 《被讨厌的勇气》 | 岸见一郎 / 古贺史健 | 阿德勒心理学与课题分离 |
-| 《富有的习惯》 | 托马斯·科里 | 日常习惯拉开财富差距 |
-| 《不公平优势》 | 亚历克斯·德科博尔德 | 挖掘自身独特长处 |
-| 《终身成长》 | 卡罗尔·德韦克 | 成长型思维 |
-| 《高效能人士的七个习惯》 | 史蒂芬·柯维 | — |
-| 《深度工作》 | 卡尔·纽波特 | 在注意力稀缺时代创造价值 |
-| 《注意力经济》/《专注》类 | — | 注意力是财富自由的底层资本 |
+| [《纳瓦尔宝典》](https://search.douban.com/book/subject_search?search_text=纳瓦尔宝典) | 埃里克·乔根森 | 财富与幸福的底层逻辑 |
+| [《原则》](https://search.douban.com/book/subject_search?search_text=原则) | 瑞·达利欧 | 生活与工作的原则体系 |
+| [《5 分钟商学院》](https://search.douban.com/book/subject_search?search_text=5 分钟商学院) | 刘润 | 像经营公司一样经营自己 |
+| [《穷查理宝典》](https://search.douban.com/book/subject_search?search_text=穷查理宝典) | 查理·芒格 | 同前，思维模型部分 |
+| [《把时间当作朋友》](https://search.douban.com/book/subject_search?search_text=把时间当作朋友) | 李笑来 | 时间不可管理，只能管理自己 |
+| [《认知觉醒》](https://search.douban.com/book/subject_search?search_text=认知觉醒) | 周岭 | 开启自我改变的原动力 |
+| [《被讨厌的勇气》](https://search.douban.com/book/subject_search?search_text=被讨厌的勇气) | 岸见一郎 / 古贺史健 | 阿德勒心理学与课题分离 |
+| [《富有的习惯》](https://search.douban.com/book/subject_search?search_text=富有的习惯) | 托马斯·科里 | 日常习惯拉开财富差距 |
+| [《不公平优势》](https://search.douban.com/book/subject_search?search_text=不公平优势) | 亚历克斯·德科博尔德 | 挖掘自身独特长处 |
+| [《终身成长》](https://search.douban.com/book/subject_search?search_text=终身成长) | 卡罗尔·德韦克 | 成长型思维 |
+| [《高效能人士的七个习惯》](https://search.douban.com/book/subject_search?search_text=高效能人士的七个习惯) | 史蒂芬·柯维 | — |
+| [《深度工作》](https://search.douban.com/book/subject_search?search_text=深度工作) | 卡尔·纽波特 | 在注意力稀缺时代创造价值 |
+| [《注意力经济》](https://search.douban.com/book/subject_search?search_text=注意力经济)/[《专注》](https://search.douban.com/book/subject_search?search_text=专注)类 | — | 注意力是财富自由的底层资本 |
 
 ### 1.7 中国作者与本土实践
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《通往财富自由之路》 | 李笑来 | 详见 [1.8 李笑来专区](#18-李笑来专区) |
-| 《手把手教你读财报》 | 唐朝 | — |
-| 《投资中最简单的事》/《投资中不简单的事》 | 邱国鹭 | — |
-| 《文明、现代化、价值投资与中国》 | 李录 | — |
-| 《价值》 | 张磊 | — |
-| 《指数基金投资指南》/《定投十年财务自由》 | 银行螺丝钉 | — |
-| 《钱从哪里来》系列 | 香帅 | 本土财富机会观察 |
-| 《香帅的北大金融学课》 | 香帅 | 得到课程 |
-| 《5 分钟商学院》 | 刘润 | — |
-| 《涛动周期论》 | 周金涛 | — |
-| 《复利信徒》 | 李杰 | 职业投资人的思考札记 |
-| 《市场的逻辑》 | 张维迎 | — |
-| 《低风险创业》 | 樊登 | — |
-| 《认知世界的经济学》 | 珍大户 | — |
+| [《通往财富自由之路》](https://search.douban.com/book/subject_search?search_text=通往财富自由之路) | 李笑来 | 详见 [1.8 李笑来专区](#18-李笑来专区) |
+| [《手把手教你读财报》](https://search.douban.com/book/subject_search?search_text=手把手教你读财报) | 唐朝 | — |
+| [《投资中最简单的事》](https://search.douban.com/book/subject_search?search_text=投资中最简单的事)/[《投资中不简单的事》](https://search.douban.com/book/subject_search?search_text=投资中不简单的事) | 邱国鹭 | — |
+| [《文明、现代化、价值投资与中国》](https://search.douban.com/book/subject_search?search_text=文明现代化价值投资与中国) | 李录 | — |
+| [《价值》](https://search.douban.com/book/subject_search?search_text=价值) | 张磊 | — |
+| [《指数基金投资指南》](https://search.douban.com/book/subject_search?search_text=指数基金投资指南)/[《定投十年财务自由》](https://search.douban.com/book/subject_search?search_text=定投十年财务自由) | 银行螺丝钉 | — |
+| [《钱从哪里来》](https://search.douban.com/book/subject_search?search_text=钱从哪里来)系列 | 香帅 | 本土财富机会观察 |
+| [《香帅的北大金融学课》](https://search.douban.com/book/subject_search?search_text=香帅的北大金融学课) | 香帅 | 得到课程 |
+| [《5 分钟商学院》](https://search.douban.com/book/subject_search?search_text=5 分钟商学院) | 刘润 | — |
+| [《涛动周期论》](https://search.douban.com/book/subject_search?search_text=涛动周期论) | 周金涛 | — |
+| [《复利信徒》](https://search.douban.com/book/subject_search?search_text=复利信徒) | 李杰 | 职业投资人的思考札记 |
+| [《市场的逻辑》](https://search.douban.com/book/subject_search?search_text=市场的逻辑) | 张维迎 | — |
+| [《低风险创业》](https://search.douban.com/book/subject_search?search_text=低风险创业) | 樊登 | — |
+| [《认知世界的经济学》](https://search.douban.com/book/subject_search?search_text=认知世界的经济学) | 珍大户 | — |
 
 ### 1.8 李笑来专区
 
@@ -252,15 +252,15 @@
 
 | 书名 | 出版年 | 核心命题 | 全文 / 在线阅读 |
 |------|--------|---------|----------------|
-| 《把时间当作朋友》 | 2009 | 时间不可管理，只能管理自己，一切靠积累 | [GitHub 官方全文](https://github.com/xiaolai/time-as-a-friend) |
-| 《韭菜的自我修养》 | 2018 | 重新定义「韭菜」，降低交易频次、看周期而非趋势 | [GitHub 中英双语全文](https://github.com/xiaolai/the-self-cultivation-of-leeks) |
-| 《自学是门手艺》 | — | 自学是一项可以刻意训练的技能，用 Python 演示「学练用造」 | [GitHub 官方全文](https://github.com/xiaolai/the-craft-of-selfteaching) |
-| 《定投改变命运》 | 2020 | 普通人靠谱的投资只有定投：长期、定期、定额、选对标的 | [GitHub 官方全文](https://github.com/xiaolai/regular-investing-in-box) |
-| 《新生——七年就是一辈子》 | — | 七年就是一辈子，持续升级自己的「操作系统」 | [GitHub 官方全文](https://github.com/xiaolai/reborn) |
-| 《财富自由之路》 | 2017 | 赎回被出售的时间自主权，把注意力放在成长上 | [在线阅读](https://xiaolai.fate.red/books/caifu-ziyou/) |
-| 《财富的真相》 | 2023 | 财富唯一正当的来源是生产，手段是足够久的积累 | [在线阅读](https://xiaolai.fate.red/books/caifu-zhenxiang/) |
-| 《思考的真相》 | 2024 | 思考只有定义、分类、比较、因果四个要素 | [在线阅读](https://xiaolai.fate.red/books/sikao-zhenxiang/) |
-| 《专注的真相》 | 2024 | 注意力是最稀缺的资源，真正的专注扎根于价值观 | [在线阅读](https://xiaolai.fate.red/books/zhuanzhu-zhenxiang/) |
+| [《把时间当作朋友》](https://search.douban.com/book/subject_search?search_text=把时间当作朋友) | 2009 | 时间不可管理，只能管理自己，一切靠积累 | [GitHub 官方全文](https://github.com/xiaolai/time-as-a-friend) |
+| [《韭菜的自我修养》](https://search.douban.com/book/subject_search?search_text=韭菜的自我修养) | 2018 | 重新定义「韭菜」，降低交易频次、看周期而非趋势 | [GitHub 中英双语全文](https://github.com/xiaolai/the-self-cultivation-of-leeks) |
+| [《自学是门手艺》](https://search.douban.com/book/subject_search?search_text=自学是门手艺) | — | 自学是一项可以刻意训练的技能，用 Python 演示「学练用造」 | [GitHub 官方全文](https://github.com/xiaolai/the-craft-of-selfteaching) |
+| [《定投改变命运》](https://search.douban.com/book/subject_search?search_text=定投改变命运) | 2020 | 普通人靠谱的投资只有定投：长期、定期、定额、选对标的 | [GitHub 官方全文](https://github.com/xiaolai/regular-investing-in-box) |
+| [《新生——七年就是一辈子》](https://search.douban.com/book/subject_search?search_text=新生——七年就是一辈子) | — | 七年就是一辈子，持续升级自己的「操作系统」 | [GitHub 官方全文](https://github.com/xiaolai/reborn) |
+| [《财富自由之路》](https://search.douban.com/book/subject_search?search_text=财富自由之路) | 2017 | 赎回被出售的时间自主权，把注意力放在成长上 | [在线阅读](https://xiaolai.fate.red/books/caifu-ziyou/) |
+| [《财富的真相》](https://search.douban.com/book/subject_search?search_text=财富的真相) | 2023 | 财富唯一正当的来源是生产，手段是足够久的积累 | [在线阅读](https://xiaolai.fate.red/books/caifu-zhenxiang/) |
+| [《思考的真相》](https://search.douban.com/book/subject_search?search_text=思考的真相) | 2024 | 思考只有定义、分类、比较、因果四个要素 | [在线阅读](https://xiaolai.fate.red/books/sikao-zhenxiang/) |
+| [《专注的真相》](https://search.douban.com/book/subject_search?search_text=专注的真相) | 2024 | 注意力是最稀缺的资源，真正的专注扎根于价值观 | [在线阅读](https://xiaolai.fate.red/books/zhuanzhu-zhenxiang/) |
 
 **开源全文与在线阅读资源**
 
@@ -297,15 +297,15 @@
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《股票作手回忆录》 | 埃德温·勒菲弗 | — |
-| 《股票大作手操盘术》 | 杰西·利弗莫尔 | — |
-| 《日本蜡烛图技术》 | 史蒂夫·尼森 | K 线技术分析经典 |
-| 《海龟交易法则》 | 柯蒂斯·费思 | 趋势跟踪与系统化交易 |
-| 《以交易为生》 | 亚历克斯·埃尔德 | 交易心理与技术分析 |
-| 《金融市场技术分析》 | 约翰·墨菲 | 技术分析体系大全 |
-| 《走进我的交易室》 | 亚历克斯·埃尔德 | — |
-| 《交易心理分析》 | 马克·道格拉斯 | 交易心态修炼 |
-| 《金融炼金术》 | 乔治·索罗斯 | 宏观交易视角 |
+| [《股票作手回忆录》](https://search.douban.com/book/subject_search?search_text=股票作手回忆录) | 埃德温·勒菲弗 | — |
+| [《股票大作手操盘术》](https://search.douban.com/book/subject_search?search_text=股票大作手操盘术) | 杰西·利弗莫尔 | — |
+| [《日本蜡烛图技术》](https://search.douban.com/book/subject_search?search_text=日本蜡烛图技术) | 史蒂夫·尼森 | K 线技术分析经典 |
+| [《海龟交易法则》](https://search.douban.com/book/subject_search?search_text=海龟交易法则) | 柯蒂斯·费思 | 趋势跟踪与系统化交易 |
+| [《以交易为生》](https://search.douban.com/book/subject_search?search_text=以交易为生) | 亚历克斯·埃尔德 | 交易心理与技术分析 |
+| [《金融市场技术分析》](https://search.douban.com/book/subject_search?search_text=金融市场技术分析) | 约翰·墨菲 | 技术分析体系大全 |
+| [《走进我的交易室》](https://search.douban.com/book/subject_search?search_text=走进我的交易室) | 亚历克斯·埃尔德 | — |
+| [《交易心理分析》](https://search.douban.com/book/subject_search?search_text=交易心理分析) | 马克·道格拉斯 | 交易心态修炼 |
+| [《金融炼金术》](https://search.douban.com/book/subject_search?search_text=金融炼金术) | 乔治·索罗斯 | 宏观交易视角 |
 
 > 注意：技术分析有效性存在争议，请勿将任何单一方法视为「必胜法则」。
 
@@ -313,26 +313,26 @@
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《从 0 到 1》 | 彼得·蒂尔 | 创新与垄断的商业哲学 |
-| 《精益创业》 | 埃里克·莱斯 | 小步迭代，降低试错成本 |
-| 《创业维艰》 | 本·霍洛维茨 | 创业路上的磨难与应对 |
-| 《四步创业法》 | Steve Blank | 客户开发与商业模型验证 |
-| 《商业模式新生代》 | 亚历山大·奥斯特瓦德 | 商业模式画布 |
-| 《低风险创业》 | 樊登 | — |
-| 《增长黑客》 | 肖恩·埃利斯 / 摩根·布朗 | — |
-| 《影响力》 | 罗伯特·西奥迪尼 | 商业心理学 |
-| 《赢》/《杰克·韦尔奇自传》 | — | 管理实践 |
+| [《从 0 到 1》](https://search.douban.com/book/subject_search?search_text=从0到1) | 彼得·蒂尔 | 创新与垄断的商业哲学 |
+| [《精益创业》](https://search.douban.com/book/subject_search?search_text=精益创业) | 埃里克·莱斯 | 小步迭代，降低试错成本 |
+| [《创业维艰》](https://search.douban.com/book/subject_search?search_text=创业维艰) | 本·霍洛维茨 | 创业路上的磨难与应对 |
+| [《四步创业法》](https://search.douban.com/book/subject_search?search_text=四步创业法) | Steve Blank | 客户开发与商业模型验证 |
+| [《商业模式新生代》](https://search.douban.com/book/subject_search?search_text=商业模式新生代) | 亚历山大·奥斯特瓦德 | 商业模式画布 |
+| [《低风险创业》](https://search.douban.com/book/subject_search?search_text=低风险创业) | 樊登 | — |
+| [《增长黑客》](https://search.douban.com/book/subject_search?search_text=增长黑客) | 肖恩·埃利斯 / 摩根·布朗 | — |
+| [《影响力》](https://search.douban.com/book/subject_search?search_text=影响力) | 罗伯特·西奥迪尼 | 商业心理学 |
+| [《赢》](https://search.douban.com/book/subject_search?search_text=赢)/[《杰克·韦尔奇自传》](https://search.douban.com/book/subject_search?search_text=杰克·韦尔奇自传) | — | 管理实践 |
 
 ### 1.11 加密资产与区块链
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《区块链革命》 | 唐·塔普斯科特 | — |
-| 《比特币：一种点对点的电子现金系统》 | 中本聪 | 白皮书 |
-| 《精通比特币》 | Andreas Antonopoulos | — |
-| 《区块链：新经济蓝图及导读》 | 梅兰妮·斯万 | — |
-| 《加密资产》类进阶读物 | — | — |
-| 《货币战争》系列 | 宋鸿兵 | 货币史视角，观点有争议，建议批判性阅读 |
+| [《区块链革命》](https://search.douban.com/book/subject_search?search_text=区块链革命) | 唐·塔普斯科特 | — |
+| [《比特币：一种点对点的电子现金系统》](https://search.douban.com/book/subject_search?search_text=比特币一种点对点的电子现金系统) | 中本聪 | 白皮书 |
+| [《精通比特币》](https://search.douban.com/book/subject_search?search_text=精通比特币) | Andreas Antonopoulos | — |
+| [《区块链：新经济蓝图及导读》](https://search.douban.com/book/subject_search?search_text=区块链新经济蓝图及导读) | 梅兰妮·斯万 | — |
+| [《加密资产》](https://search.douban.com/book/subject_search?search_text=加密资产)类进阶读物 | — | — |
+| [《货币战争》](https://search.douban.com/book/subject_search?search_text=货币战争)系列 | 宋鸿兵 | 货币史视角，观点有争议，建议批判性阅读 |
 
 > 风险提示：加密资产波动极大，且伴随监管与安全问题。本分类只做资料收录，不构成任何投资建议。
 
@@ -340,14 +340,14 @@
 
 | 书名 | 作者 | 简介 |
 |------|------|------|
-| 《巴菲特传：一个美国资本家的成长》 | 罗杰·洛温斯坦 | — |
-| 《滚雪球：巴菲特和他的财富人生》 | 艾丽斯·施罗德 | — |
-| 《芒格传》 | 珍妮特·洛 | — |
-| 《索罗斯传》 | 罗伯特·斯莱特 | — |
-| 《彼得·林奇的成功投资》 | 彼得·林奇 | 含个人经历 |
-| 《史蒂夫·乔布斯传》 | 沃尔特·艾萨克森 | — |
-| 《埃隆·马斯克传》 | 沃尔特·艾萨克森 | — |
-| 《鞋狗》 | 菲尔·奈特 | 耐克创始人的创业自述 |
+| [《巴菲特传：一个美国资本家的成长》](https://search.douban.com/book/subject_search?search_text=巴菲特传一个美国资本家的成长) | 罗杰·洛温斯坦 | — |
+| [《滚雪球：巴菲特和他的财富人生》](https://search.douban.com/book/subject_search?search_text=滚雪球巴菲特和他的财富人生) | 艾丽斯·施罗德 | — |
+| [《芒格传》](https://search.douban.com/book/subject_search?search_text=芒格传) | 珍妮特·洛 | — |
+| [《索罗斯传》](https://search.douban.com/book/subject_search?search_text=索罗斯传) | 罗伯特·斯莱特 | — |
+| [《彼得·林奇的成功投资》](https://search.douban.com/book/subject_search?search_text=彼得·林奇的成功投资) | 彼得·林奇 | 含个人经历 |
+| [《史蒂夫·乔布斯传》](https://search.douban.com/book/subject_search?search_text=史蒂夫·乔布斯传) | 沃尔特·艾萨克森 | — |
+| [《埃隆·马斯克传》](https://search.douban.com/book/subject_search?search_text=埃隆·马斯克传) | 沃尔特·艾萨克森 | — |
+| [《鞋狗》](https://search.douban.com/book/subject_search?search_text=鞋狗) | 菲尔·奈特 | 耐克创始人的创业自述 |
 
 ---
 
