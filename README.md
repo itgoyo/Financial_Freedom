@@ -37,10 +37,20 @@
   - [3.4 官方信息披露](#34-官方信息披露)
   - [3.5 海外权威网站](#35-海外权威网站)
   - [3.6 学习平台](#36-学习平台)
-- [四、学习路径建议](#四学习路径建议)
-- [五、常见概念索引](#五常见概念索引)
-- [六、防骗与风险提示](#六防骗与风险提示)
-- [七、如何贡献](#七如何贡献)
+- [四、Web3 / 加密货币专区](#四web3--加密货币专区)
+  - [4.1 风险提示（务必先读）](#41-风险提示务必先读)
+  - [4.2 中心化交易所（含邀请码）](#42-中心化交易所含邀请码)
+  - [4.3 币安 Alpha 与空投](#43-币安-alpha-与空投)
+  - [4.4 钱包](#44-钱包)
+  - [4.5 行情 / 数据 / 链上分析工具](#45-行情--数据--链上分析工具)
+  - [4.6 交易 / DEX / K线工具](#46-交易--dex--k线工具)
+  - [4.7 NFT 与 DID 身份](#47-nft-与-did-身份)
+  - [4.8 学习资源与白皮书](#48-学习资源与白皮书)
+  - [4.9 币圈 KOL 与社区](#49-币圈-kol-与社区)
+- [五、学习路径建议](#五学习路径建议)
+- [六、常见概念索引](#六常见概念索引)
+- [七、防骗与风险提示](#七防骗与风险提示)
+- [八、如何贡献](#八如何贡献)
 
 ---
 
@@ -576,7 +586,156 @@
 
 ---
 
-## 四、学习路径建议
+## 四、Web3 / 加密货币专区
+
+> 本章资料主要整理自 [itgoyo/awesome-crypto](https://github.com/itgoyo/awesome-crypto)（币圈导航虚拟加密货币资源大全），并结合本站主题补充。
+> 加密货币属于**高风险、高波动**领域，本章仅做资源索引，不构成任何投资建议。
+
+### 4.1 风险提示（务必先读）
+
+- **高风险警告**：加密货币、DeFi、meme 币、合约交易波动极大，可能损失全部本金。切勿投入无法承受损失的资金。
+- **DYOR（Do Your Own Research）**：任何项目、KOL 观点、空投教程都需自行核实，不要盲目跟单。
+- **警惕钓鱼与私钥风险**：任何索要助记词、私钥、授权签名的都是诈骗。使用 [Revoke.cash](https://revoke.cash/zh) 定期检查并撤销钱包授权。
+- **警惕「稳赚」话术**：凡承诺「保证收益」「内线消息」「刷积分稳赚」的，基本都是骗局或高危行为。
+- **遵守当地法律法规**：虚拟货币相关业务的合规性因地区而异，请遵守所在地区的监管规定。
+- **交易所邀请码说明**：下节邀请码来自资料源仓库，注册时填写可获得手续费减免；是否使用请自行判断，本站不做背书。
+
+### 4.2 中心化交易所（含邀请码）
+
+> ❗❗️️❗一旦注册完成就不再会有永久减免的机会，注册时务必使用邀请码❗️❗️❗️
+
+| 名字 | 链接 | 功能描述 |
+|------|------|---------|
+| 币安 | [https://www.binance.com](https://accounts.binance.com/zh-CN/register?ref=FANXIAN) | 邀请码：**FANXIAN**，币安交易所(持有bnb减免20%手续费)币安最近Alpha刷积分活动，空投每个月基本都可以领上万块，感兴趣可以看看[币安刷Alpha积分视频教程](https://www.youtube.com/results?search_query=币安alpha) |
+| 欧易OKX | [https://www.okx.com](https://www.okx.com/zh-hans/join/50253981) | 欧易交易所(减免20%手续费)邀请码：**50253981** ，OKX Boost(20%减免手续费)邀请码：**ZHUANMI** |
+| ByBit | [https://www.bybit.com](https://www.bybit.com/invite?ref=66QLX94) | ByBit交易所(减免20%手续费)邀请码：**66QLX94** |
+| Bitget | [https://www.bitget.com](https://www.bitget.com/zh-CN/referral/register?clacCode=4BUM7GXX) | Bitget交易所(减免20%手续费)邀请码：**4BUM7GXX** |
+| Gate.io | [https://www.gatesee.com](https://www.gatenode.xyz/share/USDTOKOK) | Gate.io交易所(减免20%手续费)邀请码：**USDTOKOK** |
+| 火币 | [https://www.htx.com](https://www.htx.com.am/invite/zh-cn/1f?invite_code=xpi6a223) | 火币交易所(减免20%手续费)邀请码：**xpi6a223** |
+| 抹茶 | [https://www.mexc.co](https://promote.mexc.com/r/wIE7fPvG) | 抹茶交易所(减免20%手续费)邀请码：**wIE7fPvG** |
+| Web3撸空投 | [@tglukongtou](https://t.me/tglukongtou) | 致力于为您提供每日更新的加密货币空投项目信息、保姆级撸空投教程、钱包安全指南与行业动态。空投官网：[web3.0xnav.com](https://web3.0xnav.com) |
+| 加密货币交流群 | [@jmhbgroup](https://t.me/jmhbgroup) | 一起交流加密货币相关内容 |
+| 监控实盘 | [@jiankongshipan](https://t.me/jiankongshipan) | 实时跟踪熬鹰、予与、风寻等交易员的实盘监控，实时提醒。开仓、加仓、减仓、平仓（爆仓）都会实时提醒，没推送说明没有操作。 |
+
+其他主流交易所：[Coinbase](https://www.coinbase.com/) · [Kraken](https://www.kraken.com/) · [KuCoin](https://www.kucoin.com)
+
+### 4.3 币安 Alpha 与空投
+
+币安 Alpha 是币安推出的活动，刷满指定交易量可获得积分，用积分抢空投。以下为相关查询工具：
+
+| 工具 | 链接 | 功能 |
+|------|------|------|
+| 币安 Alpha 空投日历 | https://alpha123.uk/zh/index.html | 实时监控币安 Alpha 项目空投 |
+| Alpha 稳定度查询 | https://alpha123.uk/zh/stability/ | 结合稳定度面板与 K 线刷交易量，减少被夹风险 |
+| AlphaHub | https://bnalphahub.com/ | 免费多钱包币安 Alpha 交易积分查询 |
+| 胖大星-空投查询 | https://pangdaxing.xyz/ | 实时监控币安 Alpha 项目空投 |
+| Alpha Bot | https://new.alphabot.cm/ | Alpha 交易量钱包查询 |
+| Alpha.DOG | https://alpha.dog/ | Alpha 交易量钱包查询 |
+
+**空投聚合**：[Defillama Airdrops](https://defillama.com/airdrops) · [活动介绍（0xnav）](https://www.0xnav.com/260.html)
+
+> 提示：刷积分、撸空投存在资金损耗、被夹、账号风控等风险，并非稳定收益，请勿轻信「月入上万」的宣传。
+
+### 4.4 钱包
+
+**软件钱包**
+
+| 钱包 | 链接 | 特点 |
+|------|------|------|
+| MetaMask | https://metamask.io/ | 浏览器扩展与移动端钱包，支持以太坊及 EVM 链，可连接 DApp 与 DeFi |
+| Trust Wallet | https://trustwallet.com/ | 多链移动钱包，支持上百种区块链资产，内置 DApp 浏览器 |
+| Coinbase Wallet | https://www.coinbase.com/wallet | Coinbase 官方非托管钱包，支持多链资产与 NFT 管理 |
+| Exodus | https://www.exodus.com/ | 桌面与移动端兼容，界面友好，集成交易与资产管理 |
+
+**硬件钱包**
+
+| 钱包 | 链接 | 特点 |
+|------|------|------|
+| Ledger | https://www.ledger.com/ | 全球知名硬件钱包，安全性与多币种支持著称 |
+| Trezor | https://trezor.io/ | 行业首批硬件钱包品牌，高安全性与友好体验 |
+| SafePal | https://www.safepal.io/ | 币安投资的硬件钱包，支持多链与离线签名 |
+| OneKey | https://onekey.so/ | 国产多功能硬件钱包，支持多币种与跨平台 |
+| Tangem | https://tangem.com/ | NFC 实体卡钱包，手机一触连接，适合日常使用 |
+| Keystone | https://keyst.one/ | 支持多币种，内置摄像头扫码签名 |
+| Ellipal | https://www.ellipal.com/ | 全封闭式冷钱包，二维码签名，完全隔离网络 |
+
+### 4.5 行情 / 数据 / 链上分析工具
+
+| 工具 | 链接 | 功能 |
+|------|------|------|
+| CoinMarketCap | https://coinmarketcap.com/zh/ | 最全面的加密货币数据与代币信息查询 |
+| CoinGecko | https://www.coingecko.com/ | 项目评分与综合排序，便于评估项目 |
+| 非小号 | https://www.feixiaohao.co/ | 国内行情工具，覆盖币种信息与交易所动态 |
+| Dune | https://dune.com/home | 链上数据分析，SQL 驱动的可视化看板 |
+| DeFiLlama | https://defillama.com/ | DeFi 数据分析（TVL、协议收入等） |
+| Nansen | https://app.nansen.ai | 链上数据分析，聪明钱追踪 |
+| Glassnode | https://glassnode.com/ | 链上数据分析及周报 |
+| Whalestats | https://www.whalestats.com/ | 前 1000 大以太坊钱包持仓分析 |
+| Arkham | https://www.arkm.com/ | 链上实体标签与地址追踪 |
+| Etherscan Gas Tracker | https://etherscan.io/gastracker | 以太坊 Gas 费实时查询 |
+| Tokenomist | https://tokenomist.ai | 代币解锁信息查询 |
+| Revoke.cash | https://revoke.cash/zh | 取消钱包授权管理，安全必备 |
+| Misttrack | https://misttrack.io/aml_risks/ | 在线查黑 U 工具，查询对方钱包地址风险 |
+| 恐慌贪婪指数 | https://alternative.me/crypto/fear-and-greed-index/ | 市场情绪指标 |
+| Ahr999 指数 | https://www.coinglass.com/pro/i/ahr999 | 比特币抄底参考指标 |
+| Ro0tdata | https://rootdata.com/zh | 项目融资信息查询 |
+
+**监听聪明钱包**：[Debot](https://debot.ai) · [GMGN](https://gmgn.ai) · [Hyperbot](https://hyperbot.network)
+
+### 4.6 交易 / DEX / K线工具
+
+| 工具 | 链接 | 功能 |
+|------|------|------|
+| TradingView | https://www.tradingview.com | 专业行情查看与画线 |
+| DEX Screener | https://dexscreener.com/ | 多链 DEX 行情监测，土狗币价与合约地址查询 |
+| DEXTools | https://www.dextools.io/app | 土狗币价浏览器，合约地址查价 |
+| Birdeye | https://birdeye.so/ | Solana 链项目 K 线行情 |
+| GMX | https://gmx.io | 去中心化交易所，现货及永续期货 |
+| Uniswap | https://uniswap.org/ | 以太坊生态龙头 DEX |
+| Orca | https://www.orca.so/ | Solana 链去中心化交易所 |
+| Curve | https://curve.fi/ | 稳定币池，被称为「币圈美联储」 |
+| 跨链桥 | https://chainlist.org | 添加区块链网络 |
+| Chaineye CEX 提币费用 | https://chaineye.tools/cexFee | CEX 提币费用查询 |
+
+### 4.7 NFT 与 DID 身份
+
+**NFT 交易市场**：[OpenSea](https://opensea.io) · [Blur](https://blur.io) · [LooksRare](https://looksrare.org/) · [X2Y2](https://x2y2.io/) · [Rarible](https://rarible.com/items) · [Gem](https://www.gem.xyz/) · [Binance NFT](https://www.binance.com/zh-CN/nft/home)
+
+**DID 域名身份**：[ENS](https://ens.domains) · [Space ID（.bnb）](https://space.id/) · [DAS（.bit）](https://www.did.id/) · [Gitcoin Passport](https://passport.gitcoin.co/) · [Base 域名](https://app.basens.domains) · [Starknet ID](https://app.starknet.id/)
+
+### 4.8 学习资源与白皮书
+
+**入门与系统学习**
+
+| 资源 | 链接 | 说明 |
+|------|------|------|
+| 区块链黑暗森林自救手册 | https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook | 慢雾团队编写的安全防护与自救指南 |
+| 慢雾安全知识库 | https://github.com/slowmist/Knowledge-Base | 区块链安全知识库 |
+| 阮一峰：为什么 Web3 与区块链有关 | https://www.ruanyifeng.com/blog/2021/12/web3.html | 中文科普解读 |
+| 区块链技术指南 | https://yeasy.gitbook.io/blockchain_guide/ | 区块链技术概述与入门 |
+| 以太坊知识库 | https://learnblockchain.cn/eth/ | 以太坊技术与生态知识库 |
+| Web3 开发者路线图 | https://web3.career/learn-web3 | 英文学习资料，推荐 |
+| MIT 区块链公开课 | https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/ | MIT 区块链与货币课程 |
+| 精通以太坊（开源书） | https://github.com/ethereumbook/ethereumbook | 以太坊进阶英文开源书 |
+| 币圈入门生存指南 | https://www.0xnav.com | 高风险市场生存与安全意识 |
+
+**经典白皮书**：[比特币白皮书](https://bitcoin.org/bitcoin.pdf) · [以太坊白皮书](https://ethereum.org/en/whitepaper/) · [Uniswap V2](https://uniswap.org/whitepaper.pdf) · [IPFS 白皮书](https://ipfs.io/ipfs/QmR7GSQM93Cx5eAg6a6yRzNde1FQv7uL6X1o4k7zrJa3LX/ipfs.draft3.pdf) · [白皮书数据库](https://whitepaperdatabase.com/)
+
+### 4.9 币圈 KOL 与社区
+
+**币圈名人（X / Twitter）**：[CZ 赵长鹏](https://x.com/cz_binance) · [Vitalik Buterin](https://x.com/VitalikButerin) · [李笑来](https://x.com/xiaolai) · [吴说区块链](https://x.com/wublockchain12) · [PlanB](https://x.com/100trillionUSD) · [Willy Woo](https://x.com/woonomic) · [孙宇晨](https://x.com/justinsuntron) · [何一](https://x.com/heyibinance)
+
+**中文 YouTuber**：[墨山猫 MØC](https://www.youtube.com/@CryptoMOC) · [脑哥 Chill 区块链](https://www.youtube.com/@brainbrocrypto) · [Vic TALK](https://www.youtube.com/@victalk6886) · [加密大漂亮](https://www.youtube.com/@GiantCutie-CH) · [mrblock 区块先生](https://www.youtube.com/@mrblocktw) · [BTV_Michael](https://www.youtube.com/@BTV_CN)
+
+**资讯媒体**：[金色财经](https://www.jinse.cn) · [巴比特](https://www.8btc.com/) · [律动 BlockBeats](https://www.theblockbeats.info/) · [PANews](https://www.panewslab.com/) · [CoinDesk](https://www.coindesk.com/) · [Cointelegraph](https://cointelegraph.com/) · [Rekt（安全事件）](https://rekt.news/zh/)
+
+**中文电报群**：[加密货币交流群](https://t.me/jmhbgroup) · [币圈日报](https://t.me/bidaily) · [BlockBeats 律动](https://t.me/blockbeats_news) · [金十数据](https://t.me/jin10shandian) · [Binance 中文群](https://t.me/BinanceChinese) · [OKX 中文社区](https://t.me/OKXOfficialChinese)
+
+> 社群使用提示：加入前检查群公告，警惕私聊诈骗与钓鱼链接；对「保证收益」「内线消息」保持怀疑；可开启「仅限管理员私聊」与「隐藏手机号」增强隐私安全。
+
+---
+
+## 五、学习路径建议
 
 > 以下为人工执行建议，非强制计划，可根据自身情况调整。
 
@@ -616,7 +775,7 @@
 
 ---
 
-## 五、常见概念索引
+## 六、常见概念索引
 
 快速理解本资料库中高频出现的概念：
 
@@ -645,7 +804,7 @@
 
 ---
 
-## 六、防骗与风险提示
+## 七、防骗与风险提示
 
 > 这一节请反复阅读。财务自由领域是骗局高发区。
 
@@ -672,7 +831,7 @@
 
 ---
 
-## 七、如何贡献
+## 八、如何贡献
 
 欢迎补充优质资源，让这份清单更完整。提交前请确认：
 
