@@ -178,7 +178,7 @@
 |------|------|------|
 | [《纳瓦尔宝典》](https://search.douban.com/book/subject_search?search_text=纳瓦尔宝典) | 埃里克·乔根森 | 财富与幸福的底层逻辑 |
 | [《原则》](https://search.douban.com/book/subject_search?search_text=原则) | 瑞·达利欧 | 生活与工作的原则体系 |
-| [《5 分钟商学院》](https://search.douban.com/book/subject_search?search_text=5 分钟商学院) | 刘润 | 像经营公司一样经营自己 |
+| [《5 分钟商学院》](https://search.douban.com/book/subject_search?search_text=5分钟商学院) | 刘润 | 像经营公司一样经营自己 |
 | [《穷查理宝典》](https://search.douban.com/book/subject_search?search_text=穷查理宝典) | 查理·芒格 | 同前，思维模型部分 |
 | [《把时间当作朋友》](https://search.douban.com/book/subject_search?search_text=把时间当作朋友) | 李笑来 | 时间不可管理，只能管理自己 |
 | [《认知觉醒》](https://search.douban.com/book/subject_search?search_text=认知觉醒) | 周岭 | 开启自我改变的原动力 |
@@ -202,7 +202,7 @@
 | [《指数基金投资指南》](https://search.douban.com/book/subject_search?search_text=指数基金投资指南)/[《定投十年财务自由》](https://search.douban.com/book/subject_search?search_text=定投十年财务自由) | 银行螺丝钉 | — |
 | [《钱从哪里来》](https://search.douban.com/book/subject_search?search_text=钱从哪里来)系列 | 香帅 | 本土财富机会观察 |
 | [《香帅的北大金融学课》](https://search.douban.com/book/subject_search?search_text=香帅的北大金融学课) | 香帅 | 得到课程 |
-| [《5 分钟商学院》](https://search.douban.com/book/subject_search?search_text=5 分钟商学院) | 刘润 | — |
+| [《5 分钟商学院》](https://search.douban.com/book/subject_search?search_text=5分钟商学院) | 刘润 | — |
 | [《涛动周期论》](https://search.douban.com/book/subject_search?search_text=涛动周期论) | 周金涛 | — |
 | [《复利信徒》](https://search.douban.com/book/subject_search?search_text=复利信徒) | 李杰 | 职业投资人的思考札记 |
 | [《市场的逻辑》](https://search.douban.com/book/subject_search?search_text=市场的逻辑) | 张维迎 | — |
