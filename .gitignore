@@ -1,0 +1,9 @@
+# 本仓库仅提交 README.md，其余一律忽略
+*
+
+# 放行白名单：本忽略文件本身 + README.md
+!.gitignore
+!README.md
+
+# WorkBuddy 项目数据目录（明确忽略，不提交）
+.workbuddy/

@@ -222,7 +222,8 @@
 | 投资标签 | 比特币早期投资者，被广泛称为「比特币首富」，中国区块链领域的标志性人物之一 |
 | 代表专栏 | 得到 App《通往财富自由之路》专栏（第一季），影响数百万读者 |
 | 社群 | 创建「定投人生课堂」「好的家庭教育」等 |
-| 相关链接 | [得到 App 作者主页](https://www.dedao.cn/) · [李老师微博](https://weibo.com/) · [李笑来个人博客](https://www.xiaolai.com/) |
+| 相关链接 | [李笑来个人博客](https://www.lixiaolai.com/) · [GitHub 主页](https://github.com/xiaolai) |
+| 开源仓库（GitHub） | [开源书库 lixiaolai.com](https://github.com/xiaolai/xiaolai.github.io) · [定投改变命运](https://github.com/xiaolai/regular-investing-in-box) · [自学是门手艺](https://github.com/xiaolai/the-craft-of-selfteaching) |
 
 **《通往财富自由之路》（繁体版书名为《通往財富自由之路》）**
 
@@ -246,6 +247,46 @@
 | 39-41. 预测与趋势 | 为什么没人能准确预测短期价格，最安全的投资策略 |
 | 44-50. 长期、执行力与共同成长 | 「长期」究竟有多长，共同成长才是最好的出路 |
 | 后记 | 如何成为一个更幸福的人 |
+
+**其他核心著作速览**
+
+| 书名 | 出版年 | 核心命题 | 全文 / 在线阅读 |
+|------|--------|---------|----------------|
+| 《把时间当作朋友》 | 2009 | 时间不可管理，只能管理自己，一切靠积累 | [GitHub 官方全文](https://github.com/xiaolai/time-as-a-friend) |
+| 《韭菜的自我修养》 | 2018 | 重新定义「韭菜」，降低交易频次、看周期而非趋势 | [GitHub 中英双语全文](https://github.com/xiaolai/the-self-cultivation-of-leeks) |
+| 《自学是门手艺》 | — | 自学是一项可以刻意训练的技能，用 Python 演示「学练用造」 | [GitHub 官方全文](https://github.com/xiaolai/the-craft-of-selfteaching) |
+| 《定投改变命运》 | 2020 | 普通人靠谱的投资只有定投：长期、定期、定额、选对标的 | [GitHub 官方全文](https://github.com/xiaolai/regular-investing-in-box) |
+| 《新生——七年就是一辈子》 | — | 七年就是一辈子，持续升级自己的「操作系统」 | [GitHub 官方全文](https://github.com/xiaolai/reborn) |
+| 《财富自由之路》 | 2017 | 赎回被出售的时间自主权，把注意力放在成长上 | [在线阅读](https://xiaolai.fate.red/books/caifu-ziyou/) |
+| 《财富的真相》 | 2023 | 财富唯一正当的来源是生产，手段是足够久的积累 | [在线阅读](https://xiaolai.fate.red/books/caifu-zhenxiang/) |
+| 《思考的真相》 | 2024 | 思考只有定义、分类、比较、因果四个要素 | [在线阅读](https://xiaolai.fate.red/books/sikao-zhenxiang/) |
+| 《专注的真相》 | 2024 | 注意力是最稀缺的资源，真正的专注扎根于价值观 | [在线阅读](https://xiaolai.fate.red/books/zhuanzhu-zhenxiang/) |
+
+**开源全文与在线阅读资源**
+
+| 资源 | 维护方 | 收录内容 | 链接 |
+|------|--------|---------|------|
+| time-as-a-friend | 官方 · 李笑来本人 | 《把时间当作朋友》全书，含「阅读说明」与第 0–7 章，豆瓣长期 8.7 分 | [GitHub 仓库](https://github.com/xiaolai/time-as-a-friend) |
+| the-self-cultivation-of-leeks | 官方 · 李笑来本人 | 《韭菜的自我修养》全文，2018 年熊市期间写就的近四万字小册子，中英双语 | [中文版](https://github.com/xiaolai/the-self-cultivation-of-leeks/blob/master/The-Self-Cultivation-of-Leeks-cn.md) · [英文版](https://github.com/xiaolai/the-self-cultivation-of-leeks/blob/master/The-Self-Cultivation-of-Leeks-en.md) |
+| the-craft-of-selfteaching | 官方 · 李笑来本人 | 《自学是门手艺》全书，19.5k stars | [GitHub 仓库](https://github.com/xiaolai/the-craft-of-selfteaching) |
+| regular-investing-in-box | 官方 · 李笑来本人 | 《定投改变命运》全书，6.5k stars | [GitHub 仓库](https://github.com/xiaolai/regular-investing-in-box) |
+| xiaolai.github.io | 官方 · 李笑来本人 | 个人站点 lixiaolai.com 源码，开源书库与比特币白皮书译本入口 | [GitHub 仓库](https://github.com/xiaolai/xiaolai.github.io) |
+| riba2534/lixiaolai | 第三方整理（非官方） | 六部作品在线阅读（xiaolai.fate.red）与 PDF 下载 | [GitHub 仓库](https://github.com/riba2534/lixiaolai) · [在线阅读](https://xiaolai.fate.red) |
+
+> 版权提示：标注「官方」的仓库为作者本人公开的全文；第三方作品集非作者维护，原著著作权归原作者及出版社所有，仅供学习交流、请勿商用，支持作者请走正规出版渠道。
+
+**核心思想脉络**
+
+| 概念 | 出处 | 含义 |
+|------|------|------|
+| 财富自由的定义 | 《通往财富自由之路》 | 不再为生活必需出售自己的时间，而非「赚够某个数字」 |
+| 注意力 > 时间 > 金钱 | 《通往财富自由之路》 | 最宝贵的财富是注意力，如何分配决定长期产出 |
+| 时间不可管理 | 《把时间当作朋友》 | 能管理的只有自己，成长唯一的路径是积累 |
+| 个人商业模式 | 《通往财富自由之路》 | 出售时间 / 同一份时间出售多次 / 购买他人的时间 |
+| 操作系统升级 | 《通往财富自由之路》 | 更新底层概念与价值观，而非只学技巧 |
+| 定投 | 《定投改变命运》 | 长期、定期、定额、选对标的，靠纪律而非预测 |
+| 韭菜的重新定义 | 《韭菜的自我修养》 | 交易频次过高、不懂周期与风险的人 |
+| 七年就是一辈子 | 《新生》 | 用长期主义规划自我迭代 |
 
 - **购买 / 阅读渠道**：[豆瓣读书](https://search.douban.com/book/subject_search?search_text=通往财富自由之路) · [得到 App 专栏](https://www.dedao.cn/) · [微信读书](https://weread.qq.com/) · [诚品书店（繁体版）](https://www.eslite.com/)
 - **关联著作**：《把时间当作朋友》《自学是门手艺》《财富自由之路》（早期版本）
@@ -324,7 +365,8 @@
 | 核心内容 | 个人成长、商业模式、注意力管理、定投与长期主义、区块链投资 |
 | 内容特点 | 强调认知升级与概念澄清，擅长用通俗语言重构对「财富」的理解 |
 | 平台 | 得到 App 专栏、个人博客、微信公众号、社群「定投人生课堂」 |
-| 相关链接 | [得到](https://www.dedao.cn/) · [个人博客](https://www.xiaolai.com/) |
+| 相关链接 | [得到](https://www.dedao.cn/) · [个人博客](https://www.xiaolai.com/) · [GitHub 主页](https://github.com/xiaolai) |
+| 开源仓库（GitHub） | [开源书库 lixiaolai.com](https://github.com/xiaolai/xiaolai.github.io) · [定投改变命运](https://github.com/xiaolai/regular-investing-in-box) · [自学是门手艺](https://github.com/xiaolai/the-craft-of-selfteaching) |
 | 必读理由 | 中文互联网「财商认知」启蒙的里程碑式作者，本仓库的核心收录对象 |
 
 ### 2.2 YouTube
@@ -613,11 +655,13 @@
 | Gate.io | [https://www.gatesee.com](https://www.gatenode.xyz/share/USDTOKOK) | Gate.io交易所(减免20%手续费)邀请码：**USDTOKOK** |
 | 火币 | [https://www.htx.com](https://www.htx.com.am/invite/zh-cn/1f?invite_code=xpi6a223) | 火币交易所(减免20%手续费)邀请码：**xpi6a223** |
 | 抹茶 | [https://www.mexc.co](https://promote.mexc.com/r/wIE7fPvG) | 抹茶交易所(减免20%手续费)邀请码：**wIE7fPvG** |
+| Coinbase | [https://www.coinbase.com](https://www.coinbase.com/) | 美国合规龙头交易所，面向机构与零售用户，支持多币种交易与托管 |
+| Kraken | [https://www.kraken.com](https://www.kraken.com/) | 老牌加密货币交易所，以安全性与合规著称 |
+| KuCoin | [https://www.kucoin.com](https://www.kucoin.com) | 老牌交易所，币种丰富，支持现货、合约与理财 |
+| Polymarket | [https://polymarket.com](https://polymarket.com/) | 链上预测市场平台，可用 USDC 对各类事件下注（注：属预测市场，非传统现货交易所） |
 | Web3撸空投 | [@tglukongtou](https://t.me/tglukongtou) | 致力于为您提供每日更新的加密货币空投项目信息、保姆级撸空投教程、钱包安全指南与行业动态。空投官网：[web3.0xnav.com](https://web3.0xnav.com) |
 | 加密货币交流群 | [@jmhbgroup](https://t.me/jmhbgroup) | 一起交流加密货币相关内容 |
 | 监控实盘 | [@jiankongshipan](https://t.me/jiankongshipan) | 实时跟踪熬鹰、予与、风寻等交易员的实盘监控，实时提醒。开仓、加仓、减仓、平仓（爆仓）都会实时提醒，没推送说明没有操作。 |
-
-其他主流交易所：[Coinbase](https://www.coinbase.com/) · [Kraken](https://www.kraken.com/) · [KuCoin](https://www.kucoin.com)
 
 ### 4.3 币安 Alpha 与空投
 
@@ -723,13 +767,52 @@
 
 ### 4.9 币圈 KOL 与社区
 
-**币圈名人（X / Twitter）**：[CZ 赵长鹏](https://x.com/cz_binance) · [Vitalik Buterin](https://x.com/VitalikButerin) · [李笑来](https://x.com/xiaolai) · [吴说区块链](https://x.com/wublockchain12) · [PlanB](https://x.com/100trillionUSD) · [Willy Woo](https://x.com/woonomic) · [孙宇晨](https://x.com/justinsuntron) · [何一](https://x.com/heyibinance)
+**币圈名人（X / Twitter）**
 
-**中文 YouTuber**：[墨山猫 MØC](https://www.youtube.com/@CryptoMOC) · [脑哥 Chill 区块链](https://www.youtube.com/@brainbrocrypto) · [Vic TALK](https://www.youtube.com/@victalk6886) · [加密大漂亮](https://www.youtube.com/@GiantCutie-CH) · [mrblock 区块先生](https://www.youtube.com/@mrblocktw) · [BTV_Michael](https://www.youtube.com/@BTV_CN)
+| 博主 | 内容方向 |
+|------|---------|
+| [CZ 赵长鹏](https://x.com/cz_binance) | 币安创始人，加密行业最具影响力人物之一 |
+| [Vitalik Buterin](https://x.com/VitalikButerin) | 以太坊联合创始人，智能合约与区块链理论核心人物 |
+| [李笑来](https://x.com/xiaolai) | 中文区块链领域标志性人物，《通往财富自由之路》作者 |
+| [吴说区块链](https://x.com/wublockchain12) | 中文区块链媒体人，行业深度报道与观点 |
+| [PlanB](https://x.com/100trillionUSD) | 量化分析师，提出 S2F 比特币价格模型 |
+| [Willy Woo](https://x.com/woonomic) | 链上数据分析师，比特币网络与周期研究 |
+| [孙宇晨](https://x.com/justinsuntron) | 波场（TRON）创始人，加密行业知名创业者 |
+| [何一](https://x.com/heyibinance) | 币安联合创始人，交易所运营与市场 |
 
-**资讯媒体**：[金色财经](https://www.jinse.cn) · [巴比特](https://www.8btc.com/) · [律动 BlockBeats](https://www.theblockbeats.info/) · [PANews](https://www.panewslab.com/) · [CoinDesk](https://www.coindesk.com/) · [Cointelegraph](https://cointelegraph.com/) · [Rekt（安全事件）](https://rekt.news/zh/)
+**中文 YouTuber**
 
-**中文电报群**：[加密货币交流群](https://t.me/jmhbgroup) · [币圈日报](https://t.me/bidaily) · [BlockBeats 律动](https://t.me/blockbeats_news) · [金十数据](https://t.me/jin10shandian) · [Binance 中文群](https://t.me/BinanceChinese) · [OKX 中文社区](https://t.me/OKXOfficialChinese)
+| 频道 | 内容方向 |
+|------|---------|
+| [墨山猫 MØC](https://www.youtube.com/@CryptoMOC) | 加密市场分析与交易策略 |
+| [脑哥 Chill 区块链](https://www.youtube.com/@brainbrocrypto) | 区块链科普与行业解读 |
+| [Vic TALK](https://www.youtube.com/@victalk6886) | 加密投资与市场观点分享 |
+| [加密大漂亮](https://www.youtube.com/@GiantCutie-CH) | 加密市场分析与行情解读 |
+| [mrblock 区块先生](https://www.youtube.com/@mrblocktw) | 区块链技术与项目研究 |
+| [BTV_Michael](https://www.youtube.com/@BTV_CN) | 加密行情与交易教学 |
+
+**资讯媒体**
+
+| 媒体 | 内容方向 |
+|------|---------|
+| [金色财经](https://www.jinse.cn) | 中文区块链资讯平台 |
+| [巴比特](https://www.8btc.com/) | 老牌区块链媒体与社区 |
+| [律动 BlockBeats](https://www.theblockbeats.info/) | 加密行业快讯与深度报道 |
+| [PANews](https://www.panewslab.com/) | 区块链数据与资讯平台 |
+| [CoinDesk](https://www.coindesk.com/) | 全球领先加密财经媒体 |
+| [Cointelegraph](https://cointelegraph.com/) | 国际区块链新闻媒体 |
+| [Rekt（安全事件）](https://rekt.news/zh/) | 加密安全事故与黑客事件复盘 |
+
+**中文电报群**
+
+| 社群 | 内容方向 |
+|------|---------|
+| [加密货币交流群](https://t.me/jmhbgroup) | 加密货币综合交流 |
+| [币圈日报](https://t.me/bidaily) | 每日币圈资讯汇总 |
+| [BlockBeats 律动](https://t.me/blockbeats_news) | 律动官方中文社区 |
+| [金十数据](https://t.me/jin10shandian) | 财经快讯与行情数据 |
+| [Binance 中文群](https://t.me/BinanceChinese) | 币安官方中文社区 |
+| [OKX 中文社区](https://t.me/OKXOfficialChinese) | 欧易官方中文社区 |
 
 > 社群使用提示：加入前检查群公告，警惕私聊诈骗与钓鱼链接；对「保证收益」「内线消息」保持怀疑；可开启「仅限管理员私聊」与「隐藏手机号」增强隐私安全。
 
